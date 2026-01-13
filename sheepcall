@@ -1,0 +1,26 @@
+set channel "#Dennis"
+
+
+bind pubm -|- "*sheep*"  pubm_saysheep
+
+proc pubm_saysheep {nick mask hand channel args} {
+   global saysheep
+   puthelp "PRIVMSG $channel :[lindex $saysheep [rand [llength $saysheep]]]"
+   }
+
+
+set saysheep {
+"Sheep Are More CT's Thing!"
+"Oh Go and Count Sheep, Just Don't Pull A CT And Take Them From Behind!"
+"There Once Was A Boy, Or A Girl Who Wanted To Marry A Sheep!"
+"Don't Do That  That's Baaaaaaaaaaaaaaaaaaad!"
+"Don't Look At Boopy The Sheep CT/CC Will Get Jeleous!!"
+"My Holes Aren't For You Baaaaaaa!"
+"Baaaa Baaa Black Sheep CT Only Accepts White Sheep Baaaaa!"
+"Old MacDonald Had A Farm, CT Raided His Sheep."
+"Your Looking At Sheep Too Much, Either Your Tired And Counting, Or Your Turning Into CT/CC Which Is It?"
+"What The Heck Are You Doing With That Sheep?"
+}
+
+putlog "Cts Sheep 0.1 by Poul loaded ..."
+#Lines Added 10
